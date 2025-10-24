@@ -1,0 +1,19 @@
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.7/ext/stringio
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-nmg20d sitelibdir\=./.gem.20251024-3478-nmg20d clean
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-nmg20d sitelibdir\=./.gem.20251024-3478-nmg20d
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-nmg20d sitelibdir\=./.gem.20251024-3478-nmg20d install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20251024-3478-nmg20d
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-nmg20d sitelibdir\=./.gem.20251024-3478-nmg20d clean

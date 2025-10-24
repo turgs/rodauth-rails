@@ -1,0 +1,18 @@
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+creating Makefile
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-35lsyc sitelibdir\=./.gem.20251024-3478-35lsyc clean
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-35lsyc sitelibdir\=./.gem.20251024-3478-35lsyc
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-35lsyc sitelibdir\=./.gem.20251024-3478-35lsyc install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20251024-3478-35lsyc/racc
+
+current directory: /home/runner/work/rodauth-rails/rodauth-rails/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251024-3478-35lsyc sitelibdir\=./.gem.20251024-3478-35lsyc clean
